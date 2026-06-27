@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Respuesta Venezuela 2026 · Directorio de ayuda verificada</title>
+<meta name="description" content="Directorio verificado de organizaciones y canales para ayudar a Venezuela tras el terremoto del 24 de junio de 2026. Cómo donar desde España, localizar personas y evitar estafas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --yellow:#FFCC00;
+    --yellow-2:#FFD83D;
+    --blue:#0033A0;
+    --blue-deep:#002472;
+    --red:#CF142B;
+    --red-deep:#A50E20;
+    --ink:#111111;
+    --paper:#FBF6E9;
+    --paper-2:#FFFFFF;
+    --slate:#3A3A3A;
+    --line:#111111;
+    --sh:6px 6px 0 var(--ink);
+    --sh-sm:4px 4px 0 var(--ink);
+    --sh-lg:9px 9px 0 var(--ink);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:150px}
+  body{
+    font-family:"Space Grotesk",system-ui,sans-serif;
+    background:var(--paper);color:var(--ink);line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+  h1,h2,h3,h4,.display{font-family:"Archivo Black",sans-serif;letter-spacing:-.01em;line-height:1;text-transform:uppercase}
+  .mono{font-family:"Space Mono",monospace;font-variant-numeric:tabular-nums}
+  a{color:var(--blue)}
+
+  /* ---- TRICOLOR RAIL (firma) ---- */
+  .tricolor{display:flex;height:10px;width:100%}
+  .tricolor i{flex:1;display:block}
+  .tricolor i:nth-child(1){background:var(--yellow)}
+  .tricolor i:nth-child(2){background:var(--blue)}
+  .tricolor i:nth-child(3){background:var(--red)}
+
+  /* ---- ALERT BAR ---- */
+  .alert-bar{
+    background:var(--red);color:#fff;
+    padding:11px 18px;font-family:"Space Mono",monospace;font-size:13px;font-weight:700;
+    letter-spacing:.04em;text-transform:uppercase;
+    position:sticky;top:0;z-index:1100;display:flex;align-items:center;justify-content:center;gap:12px;
+    border-bottom:3px solid var(--ink);text-align:center;
+  }
+  .dot{width:11px;height:11px;background:#fff;border:2px solid var(--ink);flex-shrink:0;animation:blink 1.2s steps(1) infinite}
+  @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:.25}}
+
+  /* ---- HERO ---- */
+  header.hero{position:relative;background:var(--paper);padding:46px 0 0;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:26px;align-items:start}
+  .eyebrow{display:inline-block;font-family:"Space Mono",monospace;font-size:12px;font-weight:700;
+    letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--yellow);
+    padding:6px 12px;margin-bottom:20px}
+  header.hero h1{font-size:clamp(34px,6.2vw,68px);max-width:14ch;margin-bottom:20px}
+  header.hero h1 .hl{background:var(--yellow);box-shadow:0 0 0 4px var(--yellow);
+    border:3px solid var(--ink);padding:0 .12em;display:inline-block}
+  .lede{font-size:clamp(16px,2.1vw,19px);max-width:54ch;margin-bottom:26px;font-weight:500;color:var(--slate)}
+
+  /* hero flag block + stars */
+  .flagbox{border:4px solid var(--ink);box-shadow:var(--sh-lg);background:var(--paper-2)}
+  .flagbox .band{height:62px;display:flex;align-items:center;justify-content:center;border-bottom:3px solid var(--ink)}
+  .flagbox .band.y{background:var(--yellow)}
+  .flagbox .band.b{background:var(--blue);position:relative}
+  .flagbox .band.r{background:var(--red);border-bottom:none}
+  .stars{display:block;height:44px;width:auto}
+  .flag-cap{font-family:"Space Mono",monospace;font-size:11px;font-weight:700;text-transform:uppercase;
+    letter-spacing:.08em;padding:10px 14px;border-top:3px solid var(--ink);background:var(--paper-2);text-align:center}
+
+  /* live seismic widget */
+  .seismo{margin-top:22px;border:3px solid var(--ink);box-shadow:var(--sh);background:var(--paper-2)}
+  .seismo .top{display:flex;align-items:center;gap:9px;background:var(--ink);color:#fff;
+    padding:9px 14px;font-family:"Space Mono",monospace;font-size:11.5px;font-weight:700;
+    letter-spacing:.08em;text-transform:uppercase}
+  .live-dot{width:11px;height:11px;background:#3DF07A;border:2px solid #fff;animation:blink 1.2s steps(1) infinite}
+  .seismo .body{display:flex;align-items:baseline;gap:14px;padding:16px 16px 8px}
+  .seismo .num{font-family:"Archivo Black";font-size:clamp(40px,7vw,58px);line-height:.85;color:var(--blue)}
+  .seismo .num-l{font-family:"Space Mono",monospace;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--slate)}
+  #seismo-note{font-size:12.5px;color:var(--slate);padding:0 16px 16px;line-height:1.45}
+  #seismo-note b{color:var(--ink)}
+
+  .hero-rail{margin-top:42px}
+
+  /* ---- NAV ---- */
+  nav.sticky{background:var(--yellow);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);
+    position:sticky;top:46px;z-index:1050}
+  .navrow{display:flex;gap:0;overflow-x:auto;scrollbar-width:none}
+  .navrow::-webkit-scrollbar{display:none}
+  .navrow a{padding:14px 18px;font-family:"Space Mono",monospace;font-size:13px;font-weight:700;
+    text-transform:uppercase;letter-spacing:.04em;color:var(--ink);text-decoration:none;white-space:nowrap;
+    border-right:3px solid var(--ink);transition:background .12s}
+  .navrow a:first-child{border-left:3px solid var(--ink)}
+  .navrow a:hover{background:var(--ink);color:var(--yellow)}
+  .navrow a.active{background:var(--blue);color:#fff}
+
+  main{padding:54px 0 10px}
+  section{margin-bottom:62px;scroll-margin-top:150px}
+  .sec-head{margin-bottom:28px;max-width:74ch}
+  .kicker{display:inline-block;font-family:"Space Mono",monospace;font-size:12px;font-weight:700;
+    letter-spacing:.08em;text-transform:uppercase;background:var(--red);color:#fff;
+    border:3px solid var(--ink);padding:5px 11px;margin-bottom:14px;box-shadow:var(--sh-sm)}
+  .sec-head h2{font-size:clamp(24px,3.6vw,38px);margin-bottom:10px}
+  .sec-head p{color:var(--slate);font-size:15.5px;font-weight:500}
+
+  /* ---- RECS (number blocks) ---- */
+  .recs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .rec{background:var(--paper-2);border:3px solid var(--ink);box-shadow:var(--sh);padding:0;
+    transition:transform .1s,box-shadow .1s}
+  .rec:hover{transform:translate(4px,4px);box-shadow:var(--sh-sm)}
+  .rec .n{font-family:"Archivo Black";font-size:30px;background:var(--yellow);color:var(--ink);
+    border-bottom:3px solid var(--ink);padding:10px 16px}
+  .rec .pad{padding:18px 18px 20px}
+  .rec h3{font-size:17px;margin-bottom:9px;line-height:1.05}
+  .rec p{font-size:14px;color:var(--slate);font-weight:500}
+
+  /* ---- FRAUD ---- */
+  .fraud{background:var(--yellow);border:3px solid var(--ink);box-shadow:var(--sh);
+    padding:20px 22px;display:flex;gap:16px;margin-top:24px}
+  .fraud svg{flex-shrink:0;width:30px;height:30px;color:var(--ink);margin-top:2px}
+  .fraud h3{font-size:16px;margin-bottom:6px}
+  .fraud p{font-size:14px;color:#3a2f00;font-weight:500}
+  .fraud b{color:var(--ink)}
+
+  /* ---- DIRECTORY ---- */
+  .filter-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+  .chip{font-family:"Space Mono",monospace;font-size:12px;font-weight:700;text-transform:uppercase;
+    letter-spacing:.03em;padding:7px 13px;border:3px solid var(--ink);box-shadow:var(--sh-sm)}
+  .chip.es{background:var(--yellow)}
+  .chip.intl{background:var(--blue);color:#fff}
+  .chip.local{background:var(--red);color:#fff}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px}
+  .card{background:var(--paper-2);border:3px solid var(--ink);box-shadow:var(--sh);padding:0;
+    display:flex;flex-direction:column;transition:transform .1s,box-shadow .1s}
+  .card:hover{transform:translate(4px,4px);box-shadow:var(--sh-sm)}
+  .card .cpad{padding:18px 20px 20px;display:flex;flex-direction:column;flex-grow:1}
+  .tag{display:block;font-family:"Space Mono",monospace;font-size:11px;font-weight:700;
+    text-transform:uppercase;letter-spacing:.05em;padding:7px 14px;border-bottom:3px solid var(--ink)}
+  .tag.es{background:var(--yellow);color:var(--ink)}
+  .tag.intl{background:var(--blue);color:#fff}
+  .tag.local{background:var(--red);color:#fff}
+  .card h3{font-size:18px;margin-bottom:9px;line-height:1.05}
+  .card .desc{font-size:14px;color:var(--slate);flex-grow:1;margin-bottom:15px;font-weight:500}
+  .codes{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:16px}
+  .codechip{font-family:"Space Mono",monospace;font-size:12.5px;background:var(--paper);
+    border:2px solid var(--ink);padding:6px 10px}
+  .codechip b{color:var(--red-deep)}
+  .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
+  .btn{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;font-family:"Space Mono",monospace;
+    font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;text-decoration:none;
+    border:3px solid var(--ink);box-shadow:var(--sh-sm);cursor:pointer;transition:transform .08s,box-shadow .08s}
+  .btn:hover{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+  .btn-p{background:var(--blue);color:#fff}
+  .btn-o{background:var(--paper-2);color:var(--ink)}
+
+  .callout{background:var(--blue);color:#fff;border:3px solid var(--ink);box-shadow:var(--sh);
+    padding:20px 22px;margin-top:26px;display:flex;gap:16px;font-size:14.5px;font-weight:500}
+  .callout svg{flex-shrink:0;width:26px;height:26px;color:var(--yellow);margin-top:2px}
+  .callout b{color:var(--yellow)}
+
+  /* ---- TWO COL ---- */
+  .twocol{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .panel{background:var(--paper-2);border:3px solid var(--ink);box-shadow:var(--sh);padding:22px 24px}
+  .panel h3{font-size:18px;margin-bottom:10px}
+  .panel>p{font-size:14px;color:var(--slate);margin-bottom:16px;font-weight:500}
+  .linklist{list-style:none;display:flex;flex-direction:column}
+  .linklist li{padding:13px 0;border-bottom:2px dashed var(--ink);display:flex;gap:12px;font-size:14px}
+  .linklist li:last-child{border-bottom:none}
+  .linklist .b{width:10px;height:10px;background:var(--red);border:2px solid var(--ink);flex-shrink:0;margin-top:6px}
+  .linklist a{font-weight:700;text-decoration:none;color:var(--blue)}
+  .linklist a:hover{text-decoration:underline;text-underline-offset:3px}
+  .linklist strong{font-weight:700}
+  .linklist small{color:var(--slate);display:block;font-weight:500}
+
+  /* ---- TABLE ---- */
+  .verify-banner{background:var(--red);color:#fff;border:3px solid var(--ink);box-shadow:var(--sh-sm);
+    padding:15px 18px;font-size:14px;font-weight:500;margin-bottom:18px;display:flex;gap:12px;align-items:flex-start}
+  .verify-banner svg{flex-shrink:0;width:22px;height:22px;color:#fff;margin-top:1px}
+  .verify-banner strong{font-weight:700}
+  table{width:100%;border-collapse:collapse;font-size:14px;background:var(--paper-2);
+    border:3px solid var(--ink);box-shadow:var(--sh)}
+  thead th{background:var(--ink);color:var(--yellow);text-align:left;padding:13px 16px;
+    font-family:"Space Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.05em;font-weight:700}
+  tbody td{padding:13px 16px;border-top:2px solid var(--ink);vertical-align:middle;font-weight:500}
+  tbody tr:hover{background:var(--yellow-2)}
+  .tel{font-family:"Space Mono",monospace;color:var(--red-deep);font-weight:700;text-decoration:none}
+  .tel:hover{text-decoration:underline}
+
+  /* ---- FOOTER ---- */
+  footer{background:var(--ink);color:#D8D8D8;padding:0 0 46px;font-size:13.5px}
+  footer .wrap{padding-top:38px}
+  footer h4{font-family:"Space Mono",monospace;color:var(--yellow);font-size:12px;
+    letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+  footer p{margin-bottom:12px;max-width:82ch;line-height:1.6;font-weight:500}
+  footer a{color:var(--yellow-2)}
+  .foot-meta{margin-top:22px;padding-top:18px;border-top:2px solid #444;color:#9a9a9a;
+    display:flex;flex-wrap:wrap;gap:6px 20px;font-family:"Space Mono",monospace;font-size:12px}
+
+  @media(max-width:900px){
+    .hero-grid{grid-template-columns:1fr}
+    .recs{grid-template-columns:1fr}
+    .twocol{grid-template-columns:1fr}
+  }
+  @media(max-width:520px){
+    table thead{display:none}
+    table,tbody,tr,td{display:block;width:100%}
+    tbody tr{border-top:3px solid var(--ink)}
+    tbody td{border:none;padding:8px 16px}
+    tbody td::before{content:attr(data-l);display:block;font-family:"Space Mono",monospace;font-size:11px;
+      text-transform:uppercase;letter-spacing:.04em;color:var(--slate);font-weight:700;margin-bottom:2px}
+  }
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  :focus-visible{outline:4px solid var(--red);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<div class="alert-bar"><span class="dot"></span> Emergencia · Terremotos Mw 7,2 y 7,5 en el occidente de Venezuela — 24 jun 2026</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Directorio de respuesta humanitaria</span>
+        <h1>Ayuda <span class="hl">verificada</span> para Venezuela</h1>
+        <p class="lede">Dónde donar desde España o desde cualquier país, y cómo localizar a personas tras el terremoto. Canales contrastados, fuentes citadas y avisos contra el fraude.</p>
+
+        <div class="seismo">
+          <div class="top"><span class="live-dot"></span> Sismicidad en vivo · USGS</div>
+          <div class="body">
+            <span class="num mono" id="aftershocks">—</span>
+            <span class="num-l">eventos<br>M≥2,5</span>
+          </div>
+          <div id="seismo-note"><b>Consultando al USGS…</b></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="flagbox">
+          <div class="band y"></div>
+          <div class="band b">
+            <svg class="stars" viewBox="0 0 300 60" aria-hidden="true">
+              <defs>
+                <polygon id="st" points="0,-8 1.9,-2.6 7.6,-2.5 3,1 4.7,6.5 0,3.2 -4.7,6.5 -3,1 -7.6,-2.5 -1.9,-2.6"/>
+              </defs>
+              <g fill="#ffffff" stroke="#111111" stroke-width="0.9" stroke-linejoin="round">
+                <use href="#st" x="30"  y="42"/>
+                <use href="#st" x="64"  y="30.2"/>
+                <use href="#st" x="99"  y="22.4"/>
+                <use href="#st" x="133" y="18.5"/>
+                <use href="#st" x="167" y="18.5"/>
+                <use href="#st" x="201" y="22.4"/>
+                <use href="#st" x="236" y="30.2"/>
+                <use href="#st" x="270" y="42"/>
+              </g>
+            </svg>
+          </div>
+          <div class="band r"></div>
+          <div class="flag-cap">Ocho estrellas · una sola respuesta</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-rail tricolor"><i></i><i></i><i></i></div>
+  </div>
+</header>
+
+<nav class="sticky">
+  <div class="wrap navrow">
+    <a href="#recomendaciones" class="active">Recomendaciones</a>
+    <a href="#organizaciones">Organizaciones</a>
+    <a href="#personas">Localizar personas</a>
+    <a href="#espana">Desde España</a>
+    <a href="#mundo">Desde el mundo</a>
+    <a href="#lineas">Líneas oficiales</a>
+    <a href="#verificar">Cómo verificar</a>
+  </div>
+</nav>
+
+<main>
+  <div class="wrap">
+
+    <!-- RECOMENDACIONES -->
+    <section id="recomendaciones">
+      <div class="sec-head">
+        <p class="kicker">Empieza por aquí</p>
+        <h2>Tres reglas para que tu ayuda llegue</h2>
+        <p>Basadas en guías de gestión humanitaria (OCHA, Departamento de Estado de EE. UU.) y en el contexto político de Venezuela.</p>
+      </div>
+      <div class="recs">
+        <div class="rec"><div class="n">01</div><div class="pad"><h3>Dinero, no cajas</h3><p>Las donaciones económicas rinden más que los envíos de bienes: se compra localmente lo necesario, más rápido y barato, sin saturar aduanas. Envía cajas solo si una organización pide artículos concretos con envío resuelto.</p></div></div>
+        <div class="rec"><div class="n">02</div><div class="pad"><h3>Canales neutrales</h3><p>Prioriza Iglesia (Cáritas), Cruz Roja y fondos de la ONU sobre rutas estatales o bilaterales. Por las sanciones y el gobierno interino, la ayuda está politizada y la neutralidad protege que llegue.</p></div></div>
+        <div class="rec"><div class="n">03</div><div class="pad"><h3>Pequeño y sostenido</h3><p>Un aporte mensual modesto vale más que uno puntual: financia la recuperación, que es larga y se queda sin fondos. Desde España desgravas el 80&nbsp;% de los primeros 150&nbsp;€.</p></div></div>
+      </div>
+      <div class="fraud" role="note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        <div><h3>Verifica antes de donar</h3><p>Tras un desastre se disparan las estafas. Dona en la <b>web oficial</b> de la organización, con <b>tarjeta</b>, y comprueba su transparencia (en España, sello “ONG Acreditada” de Fundación Lealtad; a nivel internacional, Charity Navigator). Desconfía de DMs, crowdfunding anónimo y de cualquiera que cobre una “tasa” por adelantado.</p></div>
+      </div>
+    </section>
+
+    <!-- ORGANIZACIONES -->
+    <section id="organizaciones">
+      <div class="sec-head">
+        <p class="kicker">Dónde donar</p>
+        <h2>Organizaciones con respuesta activa</h2>
+        <p>Selección de canales contrastados. Los códigos Bizum y cuentas pueden cambiar: confírmalos en la web oficial antes de difundir.</p>
+      </div>
+      <div class="filter-row">
+        <span class="chip es">★ Desde España (desgrava)</span>
+        <span class="chip intl">Internacional</span>
+        <span class="chip local">Local en Venezuela</span>
+      </div>
+      <div class="grid">
+
+        <div class="card">
+          <span class="tag es">Desde España</span>
+          <div class="cpad">
+            <h3>Cáritas Española → Cáritas Venezuela</h3>
+            <p class="desc">La línea más directa: casi 30 años de colaboración, 300.000&nbsp;€ ya liberados y red parroquial activa en La Guaira, la zona más golpeada. Opera al margen del gobierno.</p>
+            <div class="codes"><span class="codechip">Transferencia <b>ES87 0081 5240 0300 0349 2752</b></span><span class="codechip">Bizum: confirma código en su web</span></div>
+            <div class="acts"><a class="btn btn-p" href="https://www.caritas.es" target="_blank" rel="noopener">Donar</a><a class="btn btn-o" href="https://www.caritas.es" target="_blank" rel="noopener">caritas.es</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag es">Desde España</span>
+          <div class="cpad">
+            <h3>Cruz Roja Española</h3>
+            <p class="desc">Apoya a la Cruz Roja Venezolana: rescate, refugio, atención médica y psicológica, agua y saneamiento.</p>
+            <div class="codes"><span class="codechip">Bizum <b>33512</b></span><span class="codechip">SMS <b>VENEZUELA</b> al 38092 (6&nbsp;€)</span></div>
+            <div class="acts"><a class="btn btn-p" href="https://www.cruzroja.es" target="_blank" rel="noopener">Donar</a><a class="btn btn-o" href="https://www.cruzroja.es" target="_blank" rel="noopener">cruzroja.es</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag es">Desde España</span>
+          <div class="cpad">
+            <h3>Comité de Emergencia</h3>
+            <p class="desc">Coalición de ONG verificadas (Acción contra el Hambre, Oxfam Intermón, Médicos del Mundo, Plan International…). Una donación se reparte entre todas.</p>
+            <div class="acts"><a class="btn btn-p" href="https://www.comiteemergencia.org" target="_blank" rel="noopener">Donar</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag es">Desde España</span>
+          <div class="cpad">
+            <h3>Save the Children España</h3>
+            <p class="desc">Respuesta enfocada en la infancia afectada.</p>
+            <div class="codes"><span class="codechip">Bizum <b>13132</b></span><span class="codechip">Tel. <b>900 37 37 15</b></span></div>
+            <div class="acts"><a class="btn btn-p" href="https://www.savethechildren.es" target="_blank" rel="noopener">Donar</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag es">Desde España</span>
+          <div class="cpad">
+            <h3>UNICEF España</h3>
+            <p class="desc">Liberó 100.000&nbsp;€ de inmediato y envió suministros desde su centro de Copenhague (agua, salud infantil, refugio).</p>
+            <div class="acts"><a class="btn btn-p" href="https://www.unicef.es" target="_blank" rel="noopener">Donar</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag es">Desde España</span>
+          <div class="cpad">
+            <h3>World Central Kitchen</h3>
+            <p class="desc">La organización del chef José Andrés: comidas calientes sobre el terreno. Donable desde España por Bizum.</p>
+            <div class="codes"><span class="codechip">Bizum <b>03843</b></span></div>
+            <div class="acts"><a class="btn btn-p" href="https://wck.org" target="_blank" rel="noopener">Donar</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag intl">Internacional</span>
+          <div class="cpad">
+            <h3>Direct Relief</h3>
+            <p class="desc">Suministro médico de emergencia. Muy alta eficiencia: el 100&nbsp;% de los fondos designados se aplica a su fin.</p>
+            <div class="acts"><a class="btn btn-p" href="https://www.directrelief.org" target="_blank" rel="noopener">Donar</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag intl">Internacional</span>
+          <div class="cpad">
+            <h3>UN OCHA — Fondo Humanitario</h3>
+            <p class="desc">Fondo común gestionado por la ONU. Canaliza la mayoría de sus asignaciones a ONG nacionales: fuerte garantía de neutralidad.</p>
+            <div class="acts"><a class="btn btn-p" href="https://www.unocha.org/venezuela" target="_blank" rel="noopener">Más info</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag intl">Internacional</span>
+          <div class="cpad">
+            <h3>Médicos Sin Fronteras</h3>
+            <p class="desc">Medicina de urgencia y apoyo hospitalario en contingencia.</p>
+            <div class="acts"><a class="btn btn-p" href="https://www.msf.es" target="_blank" rel="noopener">Donar</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag local">Local · verificar</span>
+          <div class="cpad">
+            <h3>Cáritas Venezuela</h3>
+            <p class="desc">Red eclesial en las diócesis, con presencia incluso en zonas de difícil acceso. Recomendado donar a través de Cáritas Española para garantizar la trazabilidad desde Europa.</p>
+            <div class="acts"><a class="btn btn-o" href="https://www.caritas.es" target="_blank" rel="noopener">Vía Cáritas España</a></div>
+          </div>
+        </div>
+
+      </div>
+      <div class="callout">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        <div><b>Por qué dinero y no bienes:</b> según los manuales de gestión humanitaria, las donaciones económicas superan en eficiencia a los envíos físicos: dinamizan la economía local y evitan la saturación de puertos y aduanas. Los envíos de ropa o comida sin coordinar suelen convertirse en un “segundo desastre”.</div>
+      </div>
+    </section>
+
+    <!-- PERSONAS -->
+    <section id="personas">
+      <div class="sec-head">
+        <p class="kicker">Localizar personas</p>
+        <h2>Buscar y reportar familiares</h2>
+        <p>Plataformas para registrar o confirmar el estado de personas. Úsalas solo con información fiable.</p>
+      </div>
+      <div class="panel">
+        <ul class="linklist">
+          <li><span class="b"></span><div><a href="https://desaparecidosterremotovenezuela.com" target="_blank" rel="noopener">desaparecidosterremotovenezuela.com</a><small>Registro ciudadano de personas desaparecidas y localizadas tras el sismo.</small></div></li>
+          <li><span class="b"></span><div><a href="https://venezuelareporta.org" target="_blank" rel="noopener">Venezuela Te Busca (venezuelareporta.org)</a><small>Plataforma comunitaria para el cruce de datos familiares.</small></div></li>
+          <li><span class="b"></span><div><a href="https://www.cruzroja.es" target="_blank" rel="noopener">Restablecimiento de Contactos Familiares — Cruz Roja</a><small>Servicio de la Cruz Roja para reconectar familias separadas por la emergencia.</small></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ESPAÑA / VALENCIA -->
+    <section id="espana">
+      <div class="sec-head">
+        <p class="kicker">Desde España</p>
+        <h2>Diáspora, Valencia y ayudar sin dinero</h2>
+        <p>Opciones locales de alta confianza y formas de aportar tiempo en lugar de dinero.</p>
+      </div>
+      <div class="twocol">
+        <div class="panel">
+          <h3>AVEC — Valencia</h3>
+          <p>La Asociación de Venezolanos en la Comunitat Valenciana recoge donativos y necesita voluntarios para logística y, sobre todo, dinero para cubrir los envíos (el cuello de botella real).</p>
+          <ul class="linklist">
+            <li><span class="b"></span><div><strong>Valencia ciudad</strong><small>Av. Amado Granell Mesado 66 (bajo dcha.) · Av. Burjassot, bajo 29 (Tastau Gastro Bar)</small></div></li>
+            <li><span class="b"></span><div><strong>Torrent</strong><small>Calle Constitución 75</small></div></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Si tienes tiempo y no dinero</h3>
+          <ul class="linklist">
+            <li><span class="b"></span><div><strong>Reúne familias</strong><small>Registra o confirma personas en las plataformas verificadas de arriba.</small></div></li>
+            <li><span class="b"></span><div><strong>Difunde fuentes fiables</strong><small>Amplifica El Pitazo y Efecto Cocuyo. Desmiente bulos.</small></div></li>
+            <li><span class="b"></span><div><strong>Pon tus habilidades</strong><small>Médicas, psicológicas, traducción o logística, siempre a través de una organización (p. ej. PsicoLínea / Venemergencia, apoyo psicológico remoto gratuito).</small></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- MUNDO -->
+    <section id="mundo">
+      <div class="sec-head">
+        <p class="kicker">Desde cualquier país</p>
+        <h2>Donar desde fuera de España</h2>
+        <p>Canales globales con respuesta confirmada en esta emergencia. Aceptan tarjeta internacional. Regla práctica: dona a la entidad registrada en <strong>tu propio país</strong> (suele ser deducible y te ahorra comisiones de cambio).</p>
+      </div>
+      <div class="filter-row">
+        <span class="chip intl">Global</span>
+        <span class="chip es">Elige la rama de tu país</span>
+      </div>
+      <div class="grid">
+
+        <div class="card">
+          <span class="tag intl">Global · ONU</span>
+          <div class="cpad">
+            <h3>Fondo Humanitario para Venezuela (ONU)</h3>
+            <p class="desc">Fondo común de la ONU que reparte lo recaudado entre decenas de ONG locales coordinadas sobre el terreno: máxima neutralidad y trazabilidad. Tarjeta desde cualquier país; transferencia o cheque escribiendo a crisisrelief@un.org.</p>
+            <div class="acts"><a class="btn btn-p" href="https://crisisrelief.un.org/en/donate-venezuela-crisis" target="_blank" rel="noopener">Donar</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag intl">Global</span>
+          <div class="cpad">
+            <h3>International Rescue Committee (IRC)</h3>
+            <p class="desc">Equipos sobre el terreno con salud, agua, nutrición y protección. Calificaciones altas de los evaluadores independientes de ONG. Donación internacional con tarjeta.</p>
+            <div class="acts"><a class="btn btn-p" href="https://www.rescue.org/article/how-help-survivors-earthquakes-venezuela" target="_blank" rel="noopener">Donar</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag intl">Global · Salud</span>
+          <div class="cpad">
+            <h3>Project HOPE</h3>
+            <p class="desc">Coordina la respuesta sanitaria apoyando hospitales y centros de salud locales, con presencia directa en La Guaira, en el epicentro del segundo sismo.</p>
+            <div class="acts"><a class="btn btn-p" href="https://www.projecthope.org" target="_blank" rel="noopener">Donar</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag intl">EE. UU. · Caritas</span>
+          <div class="cpad">
+            <h3>Catholic Relief Services (CRS)</h3>
+            <p class="desc">Miembro de la red Caritas en Estados Unidos y socio de la respuesta. El equivalente a Cáritas para quien dona desde Norteamérica (deducible en EE. UU.).</p>
+            <div class="acts"><a class="btn btn-p" href="https://www.crs.org" target="_blank" rel="noopener">Donar</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag intl">Global</span>
+          <div class="cpad">
+            <h3>World Vision</h3>
+            <p class="desc">ONG con red internacional y foco en infancia y familias. Tiene entidad nacional en muchos países: elige la de tu país para desgravar.</p>
+            <div class="acts"><a class="btn btn-p" href="https://www.worldvision.org" target="_blank" rel="noopener">Donar</a></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="tag intl">Global</span>
+          <div class="cpad">
+            <h3>United Way Worldwide</h3>
+            <p class="desc">Red global con United Way de Venezuela movilizando voluntarios y suministros. Su Fondo de Desastres cubre tanto el auxilio inmediato como la recuperación a largo plazo.</p>
+            <div class="acts"><a class="btn btn-p" href="https://www.unitedway.org/stay-strong-venezuela" target="_blank" rel="noopener">Donar</a></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="twocol" style="margin-top:24px">
+        <div class="panel">
+          <h3>Si estás fuera de España</h3>
+          <p>Casi todas las grandes ONG tienen rama nacional. Donar en la de tu país suele dar deducción fiscal y evita comisiones de cambio de divisa.</p>
+          <ul class="linklist">
+            <li><span class="b"></span><div><strong>Cruz Roja / Media Luna Roja</strong><small>Localiza tu sociedad nacional a través de la <a href="https://www.ifrc.org" target="_blank" rel="noopener">IFRC (ifrc.org)</a>.</small></div></li>
+            <li><span class="b"></span><div><strong>Cáritas</strong><small>Tu Cáritas nacional vía <a href="https://www.caritas.org" target="_blank" rel="noopener">Caritas Internationalis</a>. En EE. UU. es CRS.</small></div></li>
+            <li><span class="b"></span><div><strong>UNICEF, Save the Children, MSF</strong><small>Busca el dominio nacional (.org de tu país) en lugar de donar al genérico.</small></div></li>
+            <li><span class="b"></span><div><strong>Diáspora venezolana</strong><small>Busca la asociación local verificada de tu ciudad antes de mover dinero por canales informales.</small></div></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Verificar (a nivel internacional)</h3>
+          <p>Antes de donar fuera de España, contrasta la organización con un evaluador independiente y con la web oficial.</p>
+          <ul class="linklist">
+            <li><span class="b"></span><div><a href="https://www.charitynavigator.org" target="_blank" rel="noopener">Charity Navigator</a><small>Evaluación de eficiencia y transparencia (EE. UU. e internacional).</small></div></li>
+            <li><span class="b"></span><div><a href="https://www.guidestar.org" target="_blank" rel="noopener">Candid / GuideStar</a><small>Datos financieros y de gobernanza de ONG.</small></div></li>
+            <li><span class="b"></span><div><a href="https://www.state.gov/responding-to-venezuela-earthquakes" target="_blank" rel="noopener">Guía del Depto. de Estado de EE. UU.</a><small>Lista de socios oficiales y reglas para donar sin caer en estafas.</small></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- LINEAS -->
+    <section id="lineas">
+      <div class="sec-head">
+        <p class="kicker">Líneas oficiales</p>
+        <h2>Emergencia dentro de Venezuela</h2>
+        <p>Para reporte de estructuras en riesgo y búsqueda y rescate.</p>
+      </div>
+      <div class="verify-banner">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        <div>Estos números y los centros de acopio dentro de Venezuela <strong>deben verificarse</strong> con fuentes oficiales antes de difundirse. Pueden cambiar durante la emergencia. No los publiques como confirmados sin contrastarlos.</div>
+      </div>
+      <table>
+        <thead><tr><th>Organismo</th><th>Teléfono</th><th>Cobertura</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Organismo">Emergencias 911</td><td data-l="Teléfono"><a class="tel" href="tel:911">911</a></td><td data-l="Cobertura">Nacional</td></tr>
+          <tr><td data-l="Organismo">Bomberos</td><td data-l="Teléfono"><a class="tel" href="tel:171">171</a></td><td data-l="Cobertura">Nacional</td></tr>
+          <tr><td data-l="Organismo">Protección Civil — verificar línea vigente</td><td data-l="Teléfono"><span class="tel">por confirmar</span></td><td data-l="Cobertura">Nacional</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- VERIFICAR -->
+    <section id="verificar">
+      <div class="sec-head">
+        <p class="kicker">Cómo verificar</p>
+        <h2>Antes de donar o difundir</h2>
+      </div>
+      <div class="recs">
+        <div class="rec"><div class="n">A</div><div class="pad"><h3>Web oficial + tarjeta</h3><p>Dona desde el dominio oficial de la organización, nunca por enlaces que te envíen. Usa tarjeta de crédito: es rastreable y reclamable.</p></div></div>
+        <div class="rec"><div class="n">B</div><div class="pad"><h3>Comprueba la transparencia</h3><p>En España, sello “ONG Acreditada” de <a href="https://www.fundacionlealtad.org" target="_blank" rel="noopener">Fundación Lealtad</a>. Internacional: <a href="https://www.charitynavigator.org" target="_blank" rel="noopener">Charity Navigator</a>.</p></div></div>
+        <div class="rec"><div class="n">C</div><div class="pad"><h3>Señales de estafa</h3><p>Prisa para donar “ya”, peticiones de cripto o datos personales, crowdfunding anónimo, “tasas” por adelantado. Ante la duda, no dones.</p></div></div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<div class="tricolor"><i></i><i></i><i></i></div>
+<footer>
+  <div class="wrap">
+    <h4>Transparencia y fuentes</h4>
+    <p>Directorio informativo sin ánimo de lucro. El contador de réplicas se consulta en vivo a la API pública del USGS; los datos sísmicos no son en tiempo real perfecto y pueden revisarse. Verifica que cada código Bizum, cuenta y teléfono sigue vigente en la web oficial antes de donar o difundir.</p>
+    <p>¿Detectas un dato desactualizado o un canal mejor? Corrige la fuente, no la difusión.</p>
+    <div class="foot-meta">
+      <span id="lastupdate">Última actualización: 27 jun 2026</span>
+      <span>USGS · UN OCHA · UN Crisis Relief · IRC · Direct Relief · Cáritas · Cruz Roja / IFRC · Fundación Lealtad · Charity Navigator</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* ---- Réplicas en vivo desde USGS (con respaldo si falla) ---- */
+  var noteEl=document.getElementById('seismo-note');
+  var countEl=document.getElementById('aftershocks');
+  var url='https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson'
+        +'&starttime=2026-06-24&minmagnitude=2.5'
+        +'&latitude=10.5&longitude=-68.3&maxradiuskm=400&orderby=time';
+  fetch(url).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+    var n=d.features.length;
+    countEl.textContent=n;
+    var top=d.features.reduce(function(a,f){return Math.max(a,f.properties.mag||0);},0);
+    noteEl.innerHTML='<b>'+n+' eventos M≥2,5</b> desde el 24 jun en la región. Mayor réplica registrada: M'+top.toFixed(1)+' (fuente USGS).';
+  }).catch(function(){
+    countEl.textContent='—';
+    noteEl.innerHTML='<b>Datos en vivo no disponibles aquí.</b> '
+      +'<a href="https://earthquake.usgs.gov/earthquakes/map/" target="_blank" rel="noopener" style="color:#0033A0;font-weight:700">Ver mapa del USGS →</a>';
+  });
+
+  /* ---- Nav activa al hacer scroll ---- */
+  var links=[].slice.call(document.querySelectorAll('.navrow a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function onScroll(){
+    var pos=window.scrollY+170,cur=-1;
+    secs.forEach(function(s,i){if(s&&s.offsetTop<=pos)cur=i;});
+    links.forEach(function(a,i){a.classList.toggle('active',i===cur);});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
